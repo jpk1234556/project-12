@@ -1,0 +1,131 @@
+[
+  {
+    "model": "users.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$720000$seed$3BvV0pIxxm3f0z0w8r3x1vQ3c7Wj3f1m3JfJ3yYJ4i0=",
+      "last_login": null,
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "System",
+      "last_name": "Admin",
+      "email": "admin@example.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2024-01-01T00:00:00Z",
+      "role": "admin",
+      "organization": "Headquarters",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$720000$seed$3BvV0pIxxm3f0z0w8r3x1vQ3c7Wj3f1m3JfJ3yYJ4i0=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "acme_sponsor",
+      "first_name": "Acme",
+      "last_name": "Sponsor",
+      "email": "sponsor@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-01-02T00:00:00Z",
+      "role": "sponsor",
+      "organization": "Acme Foundation",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$720000$seed$3BvV0pIxxm3f0z0w8r3x1vQ3c7Wj3f1m3JfJ3yYJ4i0=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "john_guardian",
+      "first_name": "John",
+      "last_name": "Guardian",
+      "email": "guardian@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-01-03T00:00:00Z",
+      "role": "guardian",
+      "organization": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "core.guardian",
+    "pk": 1,
+    "fields": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "status": "alive",
+      "phone": "+1234567890",
+      "email": "john.doe@example.com",
+      "address": "123 Main St",
+      "user": 3
+    }
+  },
+  {
+    "model": "core.student",
+    "pk": 1,
+    "fields": {
+      "first_name": "Alice",
+      "last_name": "Doe",
+      "dob": "2010-05-10",
+      "gender": "female",
+      "background": "From rural area.",
+      "guardian": 1,
+      "guardian_status": "alive",
+      "photo": null,
+      "created_at": "2024-01-04T00:00:00Z",
+      "updated_at": "2024-01-04T00:00:00Z"
+    }
+  },
+  {
+    "model": "core.sponsor",
+    "pk": 1,
+    "fields": {
+      "organization_name": "Acme Foundation",
+      "contact_name": "Jane Roe",
+      "email": "contact@acme.org",
+      "phone": "+1987654321",
+      "address": "45 Charity Ave",
+      "notes": "Priority sponsor",
+      "user": 2
+    }
+  },
+  {
+    "model": "core.sponsorship",
+    "pk": 1,
+    "fields": {
+      "student": 1,
+      "sponsor": 1,
+      "start_date": "2024-02-01",
+      "end_date": null,
+      "status": "active",
+      "amount": "100.00",
+      "currency": "USD"
+    }
+  },
+  {
+    "model": "core.educationprogress",
+    "pk": 1,
+    "fields": {
+      "student": 1,
+      "level": "primary",
+      "year": 2024,
+      "term": "T1",
+      "score": "88.50",
+      "remarks": "Great performance",
+      "attachment": null,
+      "created_at": "2024-03-01T00:00:00Z"
+    }
+  }
+]
